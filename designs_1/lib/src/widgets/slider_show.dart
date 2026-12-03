@@ -51,10 +51,7 @@ class SlideShow extends StatelessWidget {
             _Slides(slides, directionSlides),
             _buildVerticalDots(context),
           ],
-        );
-      default:
-        return _Slides(slides, directionSlides);
-    }
+        );    }
   }
 
   Widget _buildVerticalDots(BuildContext context) {

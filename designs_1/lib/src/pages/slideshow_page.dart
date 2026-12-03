@@ -21,7 +21,7 @@ class _SlideShowPageState extends State<SlideShowPage> {
       foregroundColor:
           dotPosition == dotPositionButton ? AppTheme.primary : Colors.black,
       backgroundColor: dotPosition == dotPositionButton
-          ? AppTheme.primary.withOpacity(0.1)
+          ? AppTheme.primary.withValues(alpha: 0.1)
           : Colors.transparent,
       shape: const StadiumBorder(),
       side: BorderSide(
@@ -37,7 +37,7 @@ class _SlideShowPageState extends State<SlideShowPage> {
       foregroundColor:
           directionSlides == direction ? AppTheme.primary : Colors.black,
       backgroundColor: directionSlides == direction
-          ? AppTheme.primary.withOpacity(0.1)
+          ? AppTheme.primary.withValues(alpha: 0.1)
           : Colors.transparent,
       shape: const StadiumBorder(),
       side: BorderSide(

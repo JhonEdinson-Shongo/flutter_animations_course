@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:template_app/src/themes/app_theme.dart';
 
 class HomePage
  extends StatelessWidget {

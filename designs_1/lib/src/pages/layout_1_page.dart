@@ -1,5 +1,5 @@
 import 'package:animate_do/animate_do.dart';
-import 'package:designs_1/src/widgets/MeasureSize.dart';
+import 'package:designs_1/src/widgets/measure_size.dart';
 import 'package:designs_1/src/widgets/button_list.dart';
 import 'package:designs_1/src/widgets/headers.dart';
 import 'package:flutter/material.dart';
@@ -16,7 +16,7 @@ class ButtonListItem {
 }
 
 class Layout1Page extends StatefulWidget {
-  Layout1Page({super.key});
+  const Layout1Page({super.key});
 
   @override
   State<Layout1Page> createState() => _Layout1PageState();
@@ -33,7 +33,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.indigoAccent,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 0,
     ),
     ButtonListItem(
@@ -43,7 +43,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.indigoAccent,
         Colors.indigo,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 1,
     ),
     ButtonListItem(
@@ -53,7 +53,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.deepOrange,
       ],
-      () => print('Click en Transmitir'),
+      () => debugPrint('Click en Transmitir'),
       index: 2,
     ),
     ButtonListItem(
@@ -63,7 +63,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.blue,
         Colors.blueGrey,
       ],
-      () => print('Click en Aprender ABC'),
+      () => debugPrint('Click en Aprender ABC'),
       index: 3,
     ),
     ButtonListItem(
@@ -73,7 +73,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.redAccent,
         Colors.deepPurpleAccent,
       ],
-      () => print('Click en Clima frío'),
+      () => debugPrint('Click en Clima frío'),
       index: 4,
     ),
     ButtonListItem(
@@ -83,7 +83,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.black87,
         Colors.black,
       ],
-      () => print('Click en Accesibilidad'),
+      () => debugPrint('Click en Accesibilidad'),
       index: 5,
     ),
     ButtonListItem(
@@ -93,7 +93,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.lightGreen,
         Colors.green,
       ],
-      () => print('Click en Android'),
+      () => debugPrint('Click en Android'),
       index: 6,
     ),
     ButtonListItem(
@@ -103,14 +103,14 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.cyan,
         Colors.pink,
       ],
-      () => print('Click en Zoom'),
+      () => debugPrint('Click en Zoom'),
       index: 7,
     ),
     ButtonListItem(
       'Ubicación',
       Icons.wrong_location_outlined,
       const [Colors.indigo],
-      () => print('Click en Ubicación'),
+      () => debugPrint('Click en Ubicación'),
       index: 8,
     ),
     ButtonListItem(
@@ -120,7 +120,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.amberAccent,
         Colors.limeAccent,
       ],
-      () => print('Click en Jardín'),
+      () => debugPrint('Click en Jardín'),
       index: 9,
     ),
     ButtonListItem(
@@ -130,7 +130,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.indigoAccent,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 0,
     ),
     ButtonListItem(
@@ -140,7 +140,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.indigoAccent,
         Colors.indigo,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 1,
     ),
     ButtonListItem(
@@ -150,7 +150,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.deepOrange,
       ],
-      () => print('Click en Transmitir'),
+      () => debugPrint('Click en Transmitir'),
       index: 2,
     ),
     ButtonListItem(
@@ -160,7 +160,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.blue,
         Colors.blueGrey,
       ],
-      () => print('Click en Aprender ABC'),
+      () => debugPrint('Click en Aprender ABC'),
       index: 3,
     ),
     ButtonListItem(
@@ -170,7 +170,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.redAccent,
         Colors.deepPurpleAccent,
       ],
-      () => print('Click en Clima frío'),
+      () => debugPrint('Click en Clima frío'),
       index: 4,
     ),
     ButtonListItem(
@@ -180,7 +180,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.black87,
         Colors.black,
       ],
-      () => print('Click en Accesibilidad'),
+      () => debugPrint('Click en Accesibilidad'),
       index: 5,
     ),
     ButtonListItem(
@@ -190,7 +190,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.lightGreen,
         Colors.green,
       ],
-      () => print('Click en Android'),
+      () => debugPrint('Click en Android'),
       index: 6,
     ),
     ButtonListItem(
@@ -200,14 +200,14 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.cyan,
         Colors.pink,
       ],
-      () => print('Click en Zoom'),
+      () => debugPrint('Click en Zoom'),
       index: 7,
     ),
     ButtonListItem(
       'Ubicación',
       Icons.wrong_location_outlined,
       const [Colors.indigo],
-      () => print('Click en Ubicación'),
+      () => debugPrint('Click en Ubicación'),
       index: 8,
     ),
     ButtonListItem(
@@ -217,7 +217,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.amberAccent,
         Colors.limeAccent,
       ],
-      () => print('Click en Jardín'),
+      () => debugPrint('Click en Jardín'),
       index: 9,
     ),
     ButtonListItem(
@@ -227,7 +227,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.indigoAccent,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 0,
     ),
     ButtonListItem(
@@ -237,7 +237,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.indigoAccent,
         Colors.indigo,
       ],
-      () => print('Click en Vehículos'),
+      () => debugPrint('Click en Vehículos'),
       index: 1,
     ),
     ButtonListItem(
@@ -247,7 +247,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.deepPurpleAccent,
         Colors.deepOrange,
       ],
-      () => print('Click en Transmitir'),
+      () => debugPrint('Click en Transmitir'),
       index: 2,
     ),
     ButtonListItem(
@@ -257,7 +257,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.blue,
         Colors.blueGrey,
       ],
-      () => print('Click en Aprender ABC'),
+      () => debugPrint('Click en Aprender ABC'),
       index: 3,
     ),
     ButtonListItem(
@@ -267,7 +267,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.redAccent,
         Colors.deepPurpleAccent,
       ],
-      () => print('Click en Clima frío'),
+      () => debugPrint('Click en Clima frío'),
       index: 4,
     ),
     ButtonListItem(
@@ -277,7 +277,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.black87,
         Colors.black,
       ],
-      () => print('Click en Accesibilidad'),
+      () => debugPrint('Click en Accesibilidad'),
       index: 5,
     ),
     ButtonListItem(
@@ -287,7 +287,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.lightGreen,
         Colors.green,
       ],
-      () => print('Click en Android'),
+      () => debugPrint('Click en Android'),
       index: 6,
     ),
     ButtonListItem(
@@ -297,14 +297,14 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.cyan,
         Colors.pink,
       ],
-      () => print('Click en Zoom'),
+      () => debugPrint('Click en Zoom'),
       index: 7,
     ),
     ButtonListItem(
       'Ubicación',
       Icons.wrong_location_outlined,
       const [Colors.indigo],
-      () => print('Click en Ubicación'),
+      () => debugPrint('Click en Ubicación'),
       index: 8,
     ),
     ButtonListItem(
@@ -314,7 +314,7 @@ class _Layout1PageState extends State<Layout1Page> {
         Colors.amberAccent,
         Colors.limeAccent,
       ],
-      () => print('Click en Jardín'),
+      () => debugPrint('Click en Jardín'),
       index: 9,
     ),
   ];

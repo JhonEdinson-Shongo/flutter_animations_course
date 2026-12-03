@@ -439,7 +439,7 @@ class _AnimatedSquareMoveState extends State<AnimatedSquareMove>
       child: _Rectangle(),
       builder: (context, child) {
         return Container(
-          color: Colors.black.withOpacity(0.1),
+          color: Colors.black.withValues(alpha: 0.1),
           width: MediaQuery.of(context).size.width,
           alignment: Alignment.topLeft,
           height: 160,

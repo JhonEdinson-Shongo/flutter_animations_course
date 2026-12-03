@@ -78,7 +78,7 @@ class _MenuPrincipal extends StatelessWidget {
             title: const Text('Dark Mode'),
             trailing: Switch.adaptive(
               value: appTheme.isDarkTheme,
-              activeColor: Colors.blue,
+              activeThumbColor: Colors.blue,
               onChanged: (value) => appTheme.isDarkTheme = value,
             ),
           ),
@@ -87,7 +87,7 @@ class _MenuPrincipal extends StatelessWidget {
             title: const Text('Custom Theme'),
             trailing: Switch.adaptive(
               value: appTheme.isCustomTheme,
-              activeColor: Colors.blue,
+              activeThumbColor: Colors.blue,
               onChanged: (value) => appTheme.isCustomTheme = value,
             ),
           ),

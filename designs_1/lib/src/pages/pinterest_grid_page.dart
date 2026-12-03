@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:designs_1/src/models/pinterest_model.dart';
-import 'package:designs_1/src/widgets/Pinterest_menu.dart';
+import 'package:designs_1/src/widgets/pinterest_menu.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:provider/provider.dart';
@@ -11,22 +11,22 @@ class PinterestGridPage extends StatelessWidget {
 
   final itemsMenu = [
     PinterestButton(
-      onPressed: () => print('click pie_chart'),
+      onPressed: () => debugPrint('click pie_chart'),
       icon: Icons.pie_chart,
       activeColor: Colors.red,
     ),
     PinterestButton(
-      onPressed: () => print('click search'),
+      onPressed: () => debugPrint('click search'),
       icon: Icons.search,
       activeColor: Colors.green,
     ),
     PinterestButton(
-      onPressed: () => print('click notifications'),
+      onPressed: () => debugPrint('click notifications'),
       icon: Icons.notifications,
       activeColor: Colors.cyanAccent,
     ),
     PinterestButton(
-      onPressed: () => print('click supervised_user_circle'),
+      onPressed: () => debugPrint('click supervised_user_circle'),
       icon: Icons.supervised_user_circle,
       activeColor: Colors.purple,
     ),

@@ -53,7 +53,7 @@ class ButtonList extends StatelessWidget {
                 right: -20,
                 child: Icon(
                   icon,
-                  color: textColor.withOpacity(0.2),
+                  color: textColor.withValues(alpha: 0.2),
                   size: 150,
                 ),
               ),
