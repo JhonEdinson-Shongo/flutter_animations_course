@@ -1,6 +1,5 @@
 import 'package:designs_1/src/themes/app_theme.dart';
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 
 import '../widgets/headers.dart';
 

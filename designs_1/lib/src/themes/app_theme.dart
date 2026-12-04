@@ -33,7 +33,7 @@ class AppTheme with ChangeNotifier {
     }
   }
 
-  saveLocalTheme(String theme) async {
+  Future<void> saveLocalTheme(String theme) async {
     final SharedPreferences prefs = await SharedPreferences.getInstance();
     await prefs.setString('theme', theme);
   }
@@ -76,7 +76,7 @@ class AppTheme with ChangeNotifier {
     primaryColor: primary,
     appBarTheme: const AppBarTheme(
       elevation: 0,
-      color: primary,
+      backgroundColor: primary,
       iconTheme: IconThemeData(color: Colors.white),
       titleTextStyle: TextStyle(
         color: Colors.white,
@@ -93,7 +93,7 @@ class AppTheme with ChangeNotifier {
   final ThemeData _themeLight = ThemeData.light().copyWith(
     primaryColor: primary,
     appBarTheme: const AppBarTheme(
-      color: primary,
+      backgroundColor: primary,
       elevation: 0,
       iconTheme: IconThemeData(color: Colors.white),
       titleTextStyle: TextStyle(
@@ -112,7 +112,7 @@ class AppTheme with ChangeNotifier {
   final ThemeData _themeCustom = ThemeData.light().copyWith(
     primaryColor: Colors.amber,
     appBarTheme: const AppBarTheme(
-      color: Colors.orange,
+      backgroundColor: Colors.orange,
       elevation: 0,
       iconTheme: IconThemeData(color: Colors.black),
       titleTextStyle: TextStyle(

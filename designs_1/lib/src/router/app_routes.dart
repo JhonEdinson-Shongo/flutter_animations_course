@@ -19,7 +19,7 @@ class AppRoutes {
     appRoutes.addAll(
         {'PinterestGridPage': (BuildContext context) => PinterestGridPage()});
     appRoutes.addAll(
-        {'Layout1Page': (BuildContext context) => Layout1Page()});
+        {'Layout1Page': (BuildContext context) => const Layout1Page()});
     appRoutes.addAll(
         {'Layout2Page': (BuildContext context) => const Layout2Page()});
 

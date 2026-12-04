@@ -13,7 +13,7 @@ class AppTheme {
   static final ThemeData themeLight = ThemeData.light().copyWith(
     primaryColor: primary,
     appBarTheme: const AppBarTheme(
-      color: primary,
+      backgroundColor: primary,
       elevation: 0,
       iconTheme: IconThemeData(color: white),
       titleTextStyle: TextStyle(

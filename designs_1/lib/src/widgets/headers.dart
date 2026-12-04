@@ -11,7 +11,7 @@ class HeaderRounded extends StatelessWidget {
     return Container(
       height: 300,
       decoration: const BoxDecoration(
-        borderRadius: const BorderRadius.only(
+        borderRadius: BorderRadius.only(
           bottomLeft: Radius.circular(70),
           bottomRight: Radius.circular(70),
         ),
@@ -202,8 +202,8 @@ class _HeaderWaveGradientPainter extends CustomPainter {
       end: Alignment.bottomCenter,
       colors: [
         AppTheme.primary,
-        AppTheme.primary.withOpacity(0.75),
-        AppTheme.primary.withOpacity(0.2),
+        AppTheme.primary.withValues(alpha: 0.75),
+        AppTheme.primary.withValues(alpha: 0.2),
       ],
       stops: const [0.0, 0.5, 1.0],
     );
@@ -301,7 +301,6 @@ class _HeaderLayout1State extends State<HeaderLayout1> {
 
 class _ContentHeader extends StatelessWidget {
   const _ContentHeader({
-    super.key,
     required this.widget,
   });
 
@@ -348,7 +347,6 @@ class _ContentHeader extends StatelessWidget {
 
 class _IconBackgroundHeader extends StatelessWidget {
   const _IconBackgroundHeader({
-    super.key,
     required this.opacityIcon,
     required this.scaleIcon,
     required this.widget,
@@ -368,7 +366,7 @@ class _IconBackgroundHeader extends StatelessWidget {
         duration: const Duration(milliseconds: 400),
         child: Icon(
           widget.icon,
-          color: Colors.white.withOpacity(0.1),
+          color: Colors.white.withValues(alpha: 0.1),
           size: MediaQuery.of(context).size.width * 0.8,
         ),
       ),
@@ -392,7 +390,7 @@ class _BackgroundHeader extends StatelessWidget {
       clipBehavior: Clip.hardEdge,
       width: double.infinity,
       decoration: BoxDecoration(
-        borderRadius: const BorderRadius.only(
+        borderRadius: BorderRadius.only(
           bottomLeft: Radius.circular(100),
         ),
         color: gradientColors[0],

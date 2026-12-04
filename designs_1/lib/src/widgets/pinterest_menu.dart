@@ -102,7 +102,6 @@ class _PinterestMenuBackground extends StatelessWidget {
   final List<PinterestButton> items;
   final Color backgroundColor;
   const _PinterestMenuBackground({
-    super.key,
     required this.items,
     this.backgroundColor = const Color(0xFFFFFFFF),
   });
