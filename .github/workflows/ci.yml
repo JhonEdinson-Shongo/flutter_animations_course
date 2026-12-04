@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [designs_1, template_app]
+        project: [designs_1, designs_2, template_app]
     defaults:
       run:
         working-directory: ${{ matrix.project }}

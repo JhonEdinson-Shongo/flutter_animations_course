@@ -17,9 +17,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: designs_1
     steps:
       - uses: actions/checkout@v4
 
@@ -29,13 +26,30 @@ jobs:
           channel: stable
           cache: true
 
-      - run: flutter pub get
-      - run: flutter build web --release --base-href /${{ github.event.repository.name }}/
+      # designs_1 en la raíz del sitio y designs_2 en /designs_2/.
+      - name: Build designs_1
+        working-directory: designs_1
+        run: |
+          flutter pub get
+          flutter build web --release --base-href /${{ github.event.repository.name }}/
+
+      - name: Build designs_2
+        working-directory: designs_2
+        run: |
+          flutter pub get
+          flutter build web --release --base-href /${{ github.event.repository.name }}/designs_2/
+
+      - name: Assemble site
+        run: |
+          mkdir -p site
+          cp -R designs_1/build/web/. site/
+          mkdir -p site/designs_2
+          cp -R designs_2/build/web/. site/designs_2/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: designs_1/build/web
+          path: site
 
   deploy:
     needs: build
