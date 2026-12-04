@@ -16,11 +16,14 @@ Espacio para encapsular ideas de estudio y diseños UI/UX en Flutter. El reposit
 - Portafolio orientado a mostrar buenas prácticas y velocidad de prototipado.
 - Subcarpetas autocontenidas para clonar, probar y extender sin fricción.
 
-> **Demo en vivo:** <https://jhonedinson-shongo.github.io/flutter_animations_course/> (build web de `designs_1`, se publica automáticamente con cada push a `main`).
+> **Demos en vivo** (se publican automáticamente con cada push a `main`):
+> - `designs_1`: <https://jhonedinson-shongo.github.io/flutter_animations_course/>
+> - `designs_2` (Travel / Destinos): <https://jhonedinson-shongo.github.io/flutter_animations_course/designs_2/>
 
 ## Enlaces Rápidos
 
 - Ir a [`designs_1`](designs_1/README.md)
+- Ir a [`designs_2`](designs_2/README.md) (Travel / Destinos)
 - Plantilla base [`template_app`](template_app/)
 - [Cómo ejecutar](#cómo-ejecutar)
 - [Cómo crear un nuevo diseño](#crear-un-nuevo-diseño-desde-template_app)
@@ -29,6 +32,7 @@ Espacio para encapsular ideas de estudio y diseños UI/UX en Flutter. El reposit
 ## Estructura del Repositorio
 
 - `designs_1/`: colección de pantallas y patrones visuales con animaciones, `CustomPainter`, slideshow, grid tipo Pinterest, etc. Documentación detallada en [designs_1/README.md](designs_1/README.md).
+- `designs_2/`: mini app de viajes con splash animado, tab bar, carrusel 3D con parallax y clima en partículas, favoritos que vuelan, tablero de salidas split-flap, selector de asientos y boarding pass que se imprime. Documentación en [designs_2/README.md](designs_2/README.md).
 - `template_app/`: plantilla lista para copiar y crear un nuevo diseño con estructura, rutas, tema y Provider configurados.
 - `.github/workflows/`: CI (`flutter analyze` + `flutter test`) y despliegue de la demo en GitHub Pages.
 - `.fvmrc`: versión de Flutter fijada para [FVM](https://fvm.app/).
@@ -49,6 +53,22 @@ Demostraciones enfocadas en patrones de UI y animaciones:
 - Drawer lateral en Home con encabezado (imagen + avatar) y switches para Dark/Custom Theme, con persistencia en `shared_preferences`.
 
 Más info, snippets y rutas en [designs_1/README.md](designs_1/README.md).
+
+### designs_2 — Travel / Destinos
+
+Interfaz de una app de viajes, sin imágenes externas: paisajes y mapa dibujados con `CustomPainter`.
+
+- Splash con estela dibujada por un avión y tab bar flotante con indicador animado.
+- Carrusel con perspectiva 3D (`Matrix4`), parallax por capas y clima con partículas (gaviotas, pétalos, nieve, viento, arena).
+- Corazón que vuela hasta la pestaña Favoritos y lista con `AnimatedList`.
+- Tablero de salidas con letreros split-flap y selector de asientos.
+- `Hero` con `flightShuttleBuilder` que interpola el radio de los bordes entre tarjeta y detalle.
+- Entrada escalonada con `Interval` y tarjeta de datos que gira en 3D.
+- Ruta que se dibuja con `PathMetric.extractPath` y un avión orientado con `getTangentForOffset`.
+- Postales para lanzar con física y boarding pass que se "imprime" y vuelve al centro con `SpringSimulation`.
+- Favoritos compartidos con `Provider`.
+
+Más detalle en [designs_2/README.md](designs_2/README.md).
 
 ### template_app
 
@@ -77,6 +97,11 @@ cd designs_1
 flutter pub get
 flutter run
 
+# designs_2
+cd designs_2
+flutter pub get
+flutter run
+
 # template_app (si quieres revisar la plantilla en ejecución)
 cd template_app
 flutter pub get
@@ -92,7 +117,7 @@ flutter test
 
 ## Crear un nuevo diseño desde template_app
 
-1) Duplica la carpeta `template_app` y renómbrala (por ejemplo, `designs_2`).
+1) Duplica la carpeta `template_app` y renómbrala (por ejemplo, `designs_3`).
 2) Actualiza el `name` en `pubspec.yaml` y el `package` en imports si aplica.
 3) Ajusta el `bundle id`/`applicationId` si vas a compilar en móvil.
 4) Personaliza:
@@ -125,9 +150,9 @@ Sugerencia: mantén los assets dentro de cada subproyecto (`assets/`) para indep
 
 ## Roadmap
 
-- `designs_2`: dibujo progresivo de trazos (`PathMetrics`), tarjeta 3D con `Matrix4`, animaciones con física (`SpringSimulation`), animaciones escalonadas.
-- Transiciones de página personalizadas, partículas y shaders (`FragmentProgram`).
-- Map UI kit (solo visual, con datos de ejemplo): ruta animada, marcador pulsante, radio animado.
+- ~~`designs_2`: trazos con `PathMetrics`, tarjeta 3D, física con resorte, animaciones escalonadas.~~ Hecho (Travel / Destinos).
+- Clima del destino con partículas (lluvia, nieve, estrellas) y shaders (`FragmentProgram`).
+- Map UI kit: radio animado (geofence visual) sobre el mapa de `designs_2`.
 - GIFs de previsualización por demo en los README.
 
 ## Preguntas Frecuentes
